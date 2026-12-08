@@ -164,7 +164,7 @@ class _BuySellTicketViewState extends State<BuySellTicketView> {
         final parsedQty = _parseQuantity(_qtyController.text);
 
         return SingleChildScrollView(
-          padding: const EdgeInsets.all(16),
+          padding: const EdgeInsets.all(12),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
@@ -173,7 +173,7 @@ class _BuySellTicketViewState extends State<BuySellTicketView> {
                 child: Padding(
                   padding: const EdgeInsets.symmetric(
                     horizontal: 14,
-                    vertical: 12,
+                    vertical: 10,
                   ),
                   child: Row(
                     children: [
