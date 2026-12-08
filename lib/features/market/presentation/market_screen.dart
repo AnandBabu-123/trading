@@ -110,7 +110,7 @@ class _MarketScreenState extends State<MarketScreen> {
                 )
               : ListView.separated(
                   itemCount: filteredStocks.length,
-                  separatorBuilder: (_, __) => const Divider(),
+                  separatorBuilder: (_, _) => const Divider(),
                   itemBuilder: (context, index) {
                     final stock = filteredStocks[index];
                     return InkWell(

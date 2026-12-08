@@ -52,7 +52,7 @@ class TickRateBar extends StatelessWidget {
                   ),
                   ValueListenableBuilder<int>(
                     valueListenable: feed.emittedTicksTotal,
-                    builder: (_, total, __) => Text(
+                    builder: (_, total, _) => Text(
                       'Ticks: $total',
                       style: const TextStyle(
                         fontSize: 11,

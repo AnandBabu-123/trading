@@ -126,7 +126,7 @@ class _StockPickerSheetState extends State<StockPickerSheet> {
           Expanded(
             child: ListView.separated(
               itemCount: stocks.length,
-              separatorBuilder: (_, __) => const Divider(),
+              separatorBuilder: (_, _) => const Divider(),
               itemBuilder: (context, index) {
                 final stock = stocks[index];
                 final isSelected = _orderedSelection.contains(stock.symbol);

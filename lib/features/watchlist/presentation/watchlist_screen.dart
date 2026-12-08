@@ -305,7 +305,7 @@ class WatchlistScreen extends StatelessWidget {
             child: ListView.separated(
               scrollDirection: Axis.horizontal,
               itemCount: state.watchlists.length,
-              separatorBuilder: (_, __) => const SizedBox(width: 8),
+              separatorBuilder: (_, _) => const SizedBox(width: 8),
               itemBuilder: (_, index) {
                 final wl = state.watchlists[index];
                 final isSelected = wl.id == active.id;
