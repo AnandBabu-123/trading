@@ -231,3 +231,4 @@ class PortfolioCubit extends Cubit<PortfolioState> {
     _storage.saveOrders(state.orders.map((o) => o.toJson()).toList());
   }
 }
+

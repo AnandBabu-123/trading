@@ -178,3 +178,4 @@ class WatchlistCubit extends Cubit<WatchlistState> {
     _storage.saveActiveWatchlistId(state.activeWatchlistId);
   }
 }
+

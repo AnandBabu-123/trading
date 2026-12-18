@@ -70,3 +70,4 @@ abstract final class Money {
     return (deltaPaise / basePaise) * 100.0;
   }
 }
+

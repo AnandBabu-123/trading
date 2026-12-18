@@ -86,3 +86,4 @@ abstract final class StocksCatalog {
 
   static List<String> get symbols => all.map((s) => s.symbol).toList(growable: false);
 }
+

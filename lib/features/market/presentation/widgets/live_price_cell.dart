@@ -147,3 +147,4 @@ class _LivePriceCellState extends State<LivePriceCell>
     );
   }
 }
+
